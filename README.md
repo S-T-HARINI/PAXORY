@@ -1,4 +1,4 @@
-# VinnoDrive - Cloud Storage with File Deduplication
+# PAXORY - Cloud Storage with File Deduplication
 
 A secure cloud storage application with intelligent file deduplication that saves storage space by detecting and storing duplicate files only once.
 
@@ -20,8 +20,8 @@ A secure cloud storage application with intelligent file deduplication that save
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/S-T-HARINI/vinnodrive.git
-cd vinnodrive
+git clone https://github.com/S-T-HARINI/PAXORY.git
+cd PAXORY
 ```
 
 2. **Create virtual environment**
@@ -64,10 +64,9 @@ http://127.0.0.1:8000
 - **Frontend**: HTML, CSS, JavaScript
 
 ## Project Structure
-```
-## Project Structure
-```
-vinnodrive/
+
+```text
+PAXORY/
 ├── app/
 │   ├── database.py
 │   ├── helpers.py
@@ -87,7 +86,6 @@ vinnodrive/
 ```
 
 **Note:** The `storage/blobs/` directory is automatically created when you run the application for the first time.
-```
 
 ## How Deduplication Works
 
@@ -104,6 +102,4 @@ Files are stored using SHA-256 hashing:
 
 ## Author
 
-
 S T Harini
-
